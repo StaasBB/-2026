@@ -8,7 +8,6 @@
 #define BMP_HEADER 54
 #define BMP_ROW 24
 
-/* Reads our 24-bit, 8x16 BMP files. */
 static int load_bmp(const char *name, double input[PIXELS])
 {
     unsigned char bmp[BMP_HEADER + HEIGHT * BMP_ROW];
@@ -16,7 +15,7 @@ static int load_bmp(const char *name, double input[PIXELS])
     int y, x;
 
     if (file == NULL) {
-        printf("Не удалось открыть %s\n", name);
+        printf("%s!!!\n", name);
         return 0;
     }
     fread(bmp, 1, sizeof(bmp), file);

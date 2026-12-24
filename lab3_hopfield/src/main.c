@@ -15,7 +15,7 @@ static int load_bmp(const char *name, int image[PIXELS])
     int y, x;
 
     if (file == NULL) {
-        printf("Не удалось открыть %s\n", name);
+        printf("%s!!!\n", name);
         return 0;
     }
     fread(bmp, 1, sizeof(bmp), file);
